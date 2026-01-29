@@ -1,0 +1,5 @@
+{
+  "name": "ThingOS Icon Studio",
+  "description": "A design playground and previewer for ThingOS plant-based system icons, following the v0.1 specification.",
+  "requestFramePermissions": []
+}
